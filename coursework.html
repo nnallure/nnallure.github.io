@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Nikitha Nallure</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .cw-legend {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 48px;
+            flex-wrap: wrap;
+        }
+        .cw-legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+        .cw-dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 4px;
+        }
+        .cw-dot.columbia { background: #1e3a5f; }
+        .cw-dot.iowa { background: #60a5fa; }
+        .cw-dot.waukee { background: #2563eb; }
+
+
+        .cw-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 28px;
+        }
+        .cw-card {
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            padding: 28px 24px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .cw-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        .cw-card-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: var(--gray-100);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+            font-size: 1.4rem;
+            color: var(--gray-500);
+        }
+        .cw-card h3 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 16px;
+        }
+        .cw-card ol {
+            list-style: none;
+            text-align: left;
+            counter-reset: course-counter;
+            padding-left: 0;
+        }
+        .cw-card li {
+            font-size: 0.82rem;
+            padding: 4px 0;
+            line-height: 1.5;
+            counter-increment: course-counter;
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+        }
+        .cw-card li::before {
+            content: counter(course-counter) ".";
+            font-weight: 600;
+            font-size: 0.75rem;
+            min-width: 18px;
+            flex-shrink: 0;
+        }
+        .cw-card li.columbia { color: #1e3a5f; }
+        .cw-card li.columbia::before { color: #1e3a5f; }
+        .cw-card li.iowa { color: #60a5fa; }
+        .cw-card li.iowa::before { color: #60a5fa; }
+        .cw-card li.waukee { color: #2563eb; }
+        .cw-card li.waukee::before { color: #2563eb; }
+        .cw-card li.neutral { color: var(--text-secondary); }
+
+        @media (max-width: 900px) {
+            .cw-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 500px) {
+            .cw-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">NN</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">About</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="coursework.html" class="active">Education</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <main id="main-content">
+    <div class="page-header">
+        <div class="container">
+            <h1>Education</h1>
+            <p>Academic background and coursework across three institutions.</p>
+        </div>
+    </div>
+
+    <section class="section" id="education">
+        <div class="container">
+            <div class="section-divider"></div>
+            <h2 class="section-title">Degrees</h2>
+            <div class="edu-grid">
+                <div class="edu-card fade-up">
+                    <div class="edu-top">
+                        <div class="edu-icon"><i class="fas fa-university"></i></div>
+                        <div>
+                            <h3>Columbia University</h3>
+                            <p class="edu-degree">Master of Science</p>
+                            <p class="edu-major">Applied Analytics</p>
+                        </div>
+                    </div>
+                    <p class="edu-meta"><i class="fas fa-calendar"></i>August 2024 - December 2025</p>
+                    <p class="edu-meta"><i class="fas fa-map-marker-alt"></i>New York, NY</p>
+                    <div class="edu-badge">GPA: 3.9</div>
+                </div>
+                <div class="edu-card fade-up delay-1">
+                    <div class="edu-top">
+                        <div class="edu-icon"><i class="fas fa-university"></i></div>
+                        <div>
+                            <h3>The University of Iowa</h3>
+                            <p class="edu-degree">Bachelor's in Business Administration</p>
+                            <p class="edu-major">Business Analytics and Information Systems</p>
+                        </div>
+                    </div>
+                    <p class="edu-meta"><i class="fas fa-calendar"></i>August 2021 - May 2024</p>
+                    <p class="edu-meta"><i class="fas fa-map-marker-alt"></i>Iowa City, IA</p>
+                    <div class="edu-badge">GPA: 3.8 | Graduated with Honors</div>
+                </div>
+                <div class="edu-card fade-up delay-2">
+                    <div class="edu-top">
+                        <div class="edu-icon"><i class="fas fa-school"></i></div>
+                        <div>
+                            <h3>Waukee High School</h3>
+                            <p class="edu-degree">High School Diploma</p>
+                        </div>
+                    </div>
+                    <p class="edu-meta"><i class="fas fa-calendar"></i>August 2017 - May 2021</p>
+                    <p class="edu-meta"><i class="fas fa-map-marker-alt"></i>Waukee, IA</p>
+                    <div class="edu-badge">GPA: 4.2</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background:var(--gray-50);">
+        <div class="container">
+            <div class="section-divider"></div>
+            <h2 class="section-title">Coursework</h2>
+            <div class="cw-legend">
+                <div class="cw-legend-item"><div class="cw-dot columbia"></div> Columbia University</div>
+                <div class="cw-legend-item"><div class="cw-dot iowa"></div> University of Iowa</div>
+                <div class="cw-legend-item"><div class="cw-dot waukee"></div> Waukee High School</div>
+            </div>
+
+            <div class="cw-grid">
+                <div class="cw-card fade-up">
+                    <div class="cw-card-icon"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
+                    <h3>Business &amp; Analytics</h3>
+                    <ol>
+                        <li class="columbia">Analytics in Organizational Context</li>
+                        <li class="columbia">Strategy and Analytics</li>
+                        <li class="columbia">Storytelling with Data Analytics</li>
+                        <li class="iowa">Business Computing Essentials</li>
+                        <li class="iowa">Introduction to Business Analytics</li>
+                        <li class="iowa">IS & Financial Management</li>
+                        <li class="iowa">Business Communication & Protocol</li>
+                        <li class="waukee">Entrepreneurship</li>
+                        <li class="waukee">Intro to Business</li>
+                    </ol>
+                </div>
+
+                <div class="cw-card fade-up delay-1">
+                    <div class="cw-card-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
+                    <h3>Data Science &amp; Machine Learning</h3>
+                    <ol>
+                        <li class="columbia">Applied Machine Learning</li>
+                        <li class="columbia">Applied Machine Learning II</li>
+                        <li class="columbia">Anomaly Detection</li>
+                        <li class="columbia">AI UI for Analytics</li>
+                        <li class="columbia">Research Design</li>
+                        <li class="iowa">Advanced Computing Essentials</li>
+                        <li class="iowa">Database Management</li>
+                    </ol>
+                </div>
+
+                <div class="cw-card fade-up delay-2">
+                    <div class="cw-card-icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
+                    <h3>Computer Science &amp; Technology</h3>
+                    <ol>
+                        <li class="columbia">Cloud Computing</li>
+                        <li class="columbia">Fundamentals of Data Engineering</li>
+                        <li class="waukee">AP Computer Science A</li>
+                        <li class="waukee">APCS Web Based Technology</li>
+                        <li class="waukee">Computer Applications</li>
+                        <li class="waukee">Advanced Computer Applications</li>
+                        <li class="waukee">Web Design</li>
+                    </ol>
+                </div>
+
+                <div class="cw-card fade-up delay-3">
+                    <div class="cw-card-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></div>
+                    <h3>Innovation &amp; Design</h3>
+                    <ol>
+                        <li class="columbia">Social Innovation using Data Driven Design</li>
+                        <li class="columbia">Solving Real World Problems with Analytics</li>
+                        <li class="iowa">Foundations of Business Analytics</li>
+                        <li class="iowa">Professional Development</li>
+                    </ol>
+                </div>
+
+                <div class="cw-card fade-up">
+                    <div class="cw-card-icon"><i class="fas fa-calculator" aria-hidden="true"></i></div>
+                    <h3>Mathematics &amp; Statistics</h3>
+                    <ol>
+                        <li class="iowa">Statistics for Business</li>
+                        <li class="iowa">Quantitative Methods for Business</li>
+                        <li class="iowa">Calculus for Business</li>
+                        <li class="waukee">AP Statistics</li>
+                        <li class="waukee">Pre-Calculus</li>
+                        <li class="waukee">Algebra I/II</li>
+                        <li class="waukee">Geometry</li>
+                    </ol>
+                </div>
+
+                <div class="cw-card fade-up delay-1">
+                    <div class="cw-card-icon"><i class="fas fa-flask" aria-hidden="true"></i></div>
+                    <h3>Science</h3>
+                    <ol>
+                        <li class="waukee">AP Biology</li>
+                        <li class="waukee">Physical Science</li>
+                    </ol>
+                </div>
+
+                <div class="cw-card fade-up delay-2">
+                    <div class="cw-card-icon"><i class="fas fa-landmark" aria-hidden="true"></i></div>
+                    <h3>Social Studies &amp; Economics</h3>
+                    <ol>
+                        <li class="iowa">Principles of Microeconomics</li>
+                        <li class="iowa">Principles of Macroeconomics</li>
+                        <li class="iowa">Financial Accounting</li>
+                        <li class="iowa">Introduction to Marketing Strategy</li>
+                        <li class="iowa">Business Law</li>
+                        <li class="waukee">AP American Government</li>
+                        <li class="waukee">AP US History</li>
+                        <li class="waukee">World History</li>
+                        <li class="waukee">Psychology</li>
+                    </ol>
+                </div>
+
+                <div class="cw-card fade-up delay-3">
+                    <div class="cw-card-icon"><i class="fas fa-palette" aria-hidden="true"></i></div>
+                    <h3>Electives</h3>
+                    <ol>
+                        <li class="iowa">World Events Today</li>
+                        <li class="iowa">Honors Coaching Practicum</li>
+                        <li class="iowa">Career & Research Development</li>
+                        <li class="iowa">Create Your Way to Happiness</li>
+                        <li class="waukee">Photography</li>
+                        <li class="waukee">Speech</li>
+                        <li class="waukee">Spanish III</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p>&copy; 2025 Nikitha Nallure. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/nikithanallure/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/nnallure" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                    <a href="mailto:niki.nallure@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

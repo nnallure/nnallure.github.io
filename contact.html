@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Nikitha Nallure</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">NN</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">About</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="coursework.html">Education</a></li>
+                <li><a href="contact.html" class="nav-cta active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <main id="main-content">
+    <section class="contact-section" style="padding-top:140px;">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Let's Connect</h2>
+                    <p>I'm always open to discussing new opportunities, collaborations, or ideas. Whether you have a question or just want to say hello, I'd love to hear from you!</p>
+                    <div class="contact-methods">
+                        <a href="mailto:niki.nallure@gmail.com" class="contact-method">
+                            <div class="contact-method-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>niki.nallure@gmail.com</p>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/nikithanallure/" target="_blank" rel="noopener" class="contact-method">
+                            <div class="contact-method-icon"><i class="fab fa-linkedin-in" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/nikithanallure</p>
+                            </div>
+                        </a>
+                        <a href="https://github.com/nnallure" target="_blank" rel="noopener" class="contact-method">
+                            <div class="contact-method-icon"><i class="fab fa-github" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>github.com/nnallure</p>
+                            </div>
+                        </a>
+                        <a href="tel:+15157241488" class="contact-method">
+                            <div class="contact-method-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 515-724-1488</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://www.linkedin.com/in/nikithanallure/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/nnallure" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="mailto:niki.nallure@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrap">
+                    <h3>Send a Message</h3>
+                    <form action="https://formsubmit.co/niki.nallure@gmail.com" method="POST">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="https://nnallure.github.io/">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="How can I help you?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p>&copy; 2025 Nikitha Nallure. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/nikithanallure/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/nnallure" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                    <a href="mailto:niki.nallure@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

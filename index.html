@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikitha Nallure | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">NN</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">About</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="coursework.html">Education</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <a href="#about" class="skip-link">Skip to content</a>
+    <main>
+    <section class="hero" id="hero">
+        <div class="hero-particles">
+            <div class="particle particle-1"></div>
+            <div class="particle particle-2"></div>
+            <div class="particle particle-3"></div>
+            <div class="particle particle-4"></div>
+        </div>
+        <div class="hero-grid">
+            <div class="hero-left">
+                <h1 class="hero-name">Nikitha Nallure</h1>
+                <p class="hero-title">Data Analyst</p>
+                <p class="hero-sub">M.S. Applied Analytics | Columbia University</p>
+                <div class="hero-btns">
+                    <a href="contact.html" class="btn btn-white">Get in Touch <i class="fas fa-arrow-right"></i></a>
+                    <a href="experience.html" class="btn btn-white-outline">View My Work</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/nikithanallure/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/nnallure" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:niki.nallure@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-photo">
+                    <img src="headshot.png" alt="Nikitha Nallure headshot">
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-num" data-target="12">0</span>
+                        <span class="hero-stat-label">Experiences</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-num" data-target="4">0</span>
+                        <span class="hero-stat-label">Projects</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-num" data-target="3.9" data-decimal="true">0</span>
+                        <span class="hero-stat-label">GPA at Columbia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-divider"></div>
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3 class="about-heading fade-up" style="font-size:1.1rem;font-weight:700;color:var(--primary);margin-bottom:12px;"><i class="fas fa-fire" style="margin-right:8px;"></i>My Motivation</h3>
+                    <p class="fade-up delay-1">Growing up, I was always the person trying to figure out why something worked the way it did. I was drawn to problems that didn't have obvious answers, the kind that required sitting with uncertainty long enough to find the thread worth pulling. That instinct eventually led me to data, not because it was a practical career path, but because it felt like the closest thing to a universal language for understanding the world.</p>
+                    <p class="fade-up delay-2">What motivates me is the moment a messy, complicated dataset becomes a clear story that changes how someone makes a decision. I've seen that happen in healthcare, in financial services, in government, and every time it does, it reinforces why I got into this work. I'm not interested in analysis for its own sake. I'm interested in what comes after it.</p>
+
+                    <h3 class="about-heading fade-up" style="font-size:1.1rem;font-weight:700;color:var(--primary);margin-top:28px;margin-bottom:12px;"><i class="fas fa-book-open" style="margin-right:8px;"></i>My Story</h3>
+                    <p class="fade-up delay-1">I grew up in Iowa, the kind of place where you learn early to be resourceful and self-directed. I was drawn to both business and technology from the start, which eventually led me to pursue Business Analytics and Information Systems at the University of Iowa, where I graduated with honors. During my time there, I stopped treating coursework and professional experience as separate things. I interned at Principal Financial Group, where I queried and built client datasets in SAS, developed Power BI dashboards using DAX and Power Query M, and supported forecasting models that shaped strategic decision-making at the leadership level. I spent time in London with Endource, building segmentation models that improved customer retention. I worked at Wellmark Blue Cross Blue Shield, building dashboards in Azure DevOps and Power BI to track performance metrics, and later at Wells Fargo, where I set residual prices for machinery, analyzed commercial loan portfolios, and built data pipelines supporting collateral valuation and risk scoring. Those roles taught me that data quality and pipeline integrity are often the unglamorous work that makes everything else possible.</p>
+                    <p class="fade-up delay-2">After graduating, I moved to New York to pursue my MS in Applied Analytics at Columbia University, which gave me the space to go deeper on the technical side while staying grounded in real-world application. I worked as a Business Analyst at CMS, analyzing Medicare and Medicaid claims data to surface anomalies in improper payments and reviewing website content to reduce ambiguous guidance contributing to payment errors. I've also had the opportunity to TA multiple courses at Columbia, which has sharpened how I communicate complex ideas to people at different levels of technical fluency. Every role has added a layer, and the throughline across all of it has been the same: find the signal, translate it into something actionable, and build something that holds up under scrutiny.</p>
+                </div>
+                <div class="about-sidebar">
+                    <div class="card fade-up delay-2">
+                        <h3 style="font-size:1rem;font-weight:700;margin-bottom:16px;">Quick Info</h3>
+                        <ul class="info-list">
+                            <li><i class="fas fa-map-marker-alt"></i> New York, NY</li>
+                            <li><i class="fas fa-graduation-cap"></i> Columbia University</li>
+                            <li><i class="fas fa-briefcase"></i> Data Analyst @ ePATHUSA</li>
+                            <li><i class="fas fa-envelope"></i> niki.nallure@gmail.com</li>
+                            <li><i class="fas fa-phone"></i> +1 515-724-1488</li>
+                            <li><i class="fab fa-linkedin-in"></i> <a href="https://www.linkedin.com/in/nikithanallure/" target="_blank" style="color:var(--primary);">nikithanallure</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="personal" style="background:var(--gray-50);">
+        <div class="container">
+            <div class="section-divider"></div>
+            <h2 class="section-title">Personal</h2>
+            <p class="section-subtitle">Here's what drives me.</p>
+
+            <div class="interests-grid">
+                <div class="interest-card fade-up">
+                    <div class="interest-icon"><i class="fas fa-table-tennis-paddle-ball"></i></div>
+                    <h4>Tennis</h4>
+                    <p>Competitive player</p>
+                </div>
+                <div class="interest-card fade-up delay-1">
+                    <div class="interest-icon"><i class="fas fa-person-walking"></i></div>
+                    <h4>Bharatanatyam</h4>
+                    <p>Indian classical dance</p>
+                </div>
+                <div class="interest-card fade-up delay-2">
+                    <div class="interest-icon"><i class="fas fa-hand-fist"></i></div>
+                    <h4>Taekwondo</h4>
+                    <p>2nd Degree Black Belt</p>
+                </div>
+                <div class="interest-card fade-up delay-3">
+                    <div class="interest-icon"><i class="fas fa-camera"></i></div>
+                    <h4>Photography</h4>
+                    <p>Landscape photography</p>
+                </div>
+            </div>
+
+            <div class="fade-up">
+                <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:6px;"><i class="fas fa-plane" style="color:var(--primary);margin-right:8px;"></i>Where I've Been</h3>
+                <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:20px;">Hover or tap on pins to see the places I've traveled to around the world.</p>
+                <div class="map-container">
+                    <div id="travel-map"></div>
+                </div>
+                <div class="map-legend" style="margin-top:14px;">
+                    <div class="map-legend-item"><div class="legend-dot intl"></div> Places Visited</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p>&copy; 2025 Nikitha Nallure. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/nikithanallure/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/nnallure" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                    <a href="mailto:niki.nallure@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+    <script src="map.js"></script>
+</body>
+</html>
